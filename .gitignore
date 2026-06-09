@@ -1,0 +1,21 @@
+# Build output
+target/*
+!target/.gitkeep
+
+# Java / Quarkus generated files
+*.class
+*.log
+.classpath
+.project
+.settings/
+.mvn/wrapper/apache-maven-*/
+.mvn/wrapper/apache-maven-*-bin.zip
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Local environment
+.env
+.env.*
+!.env.example

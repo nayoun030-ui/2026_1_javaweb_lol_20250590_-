@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>다운로드 | 리그 오브 레전드</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/search.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="League of Legends home">
+      <span class="brand-riot">RIOT GAMES</span>
+      <span class="brand-divider"></span>
+      <span class="brand-lol">LOL</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" data-nav-toggle>
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="primary-nav" aria-label="주요 메뉴" data-primary-nav>
+      <a href="../pages/news.html">새소식</a>
+      <a href="../pages/champions.html">챔피언</a>
+      <a href="../index.html#modes">게임 모드</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-link" href="../login/login.html">로그인</a>
+      <a class="header-cta" href="../login/register.html">무료로 플레이하기</a>
+    </div>
+  </header>
+
+  <main class="download-main">
+    <section class="download-hero download-hero-upgraded">
+      <picture>
+        <img
+          class="download-hero-bg"
+          src="../img/download/rift-bg.png"
+          alt="소환사의 협곡 다운로드 배경"
+        >
+      </picture>
+      <div class="download-copy">
+        <span class="eyebrow">게임 시작</span>
+        <h1>리그 오브 레전드 다운로드</h1>
+        <p>
+          클라이언트를 설치하고 소환사의 협곡, 무작위 총력전, 전략적 팀 전투를
+          한 곳에서 시작하세요.
+        </p>
+        <div class="download-actions" aria-label="운영체제별 다운로드">
+          <a
+            class="button button-primary"
+            href="../login/register.html"
+            data-download-platform="windows"
+          >
+            Windows 다운로드
+          </a>
+          <a
+            class="button button-secondary"
+            href="../login/register.html"
+            data-download-platform="mac"
+          >
+            Mac 다운로드
+          </a>
+        </div>
+        <p class="download-note">
+          과제용 페이지이므로 실제 설치 파일 URL 대신 기존 회원가입 흐름으로
+          연결합니다.
+        </p>
+        <div class="state-message download-state-message" id="downloadStatusMessage" role="status" aria-live="polite" hidden>
+          <div>
+            <strong>다운로드 준비 안내</strong>
+            <p>현재 과제용 페이지에서는 회원가입/로그인 화면으로 연결됩니다. 링크가 열리지 않으면 다시 시도해 주세요.</p>
+          </div>
+          <button class="button button-secondary" type="button" id="downloadRetryButton">다시 시도</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="download-guide-section">
+      <div class="section-shell">
+        <div class="section-heading centered-heading">
+          <span class="eyebrow">설치 안내</span>
+          <h2>3단계로 시작</h2>
+        </div>
+        <div class="install-step-grid">
+          <article class="install-step-card">
+            <span>01</span>
+            <h3>다운로드</h3>
+            <p>운영체제에 맞는 클라이언트 다운로드 버튼을 선택합니다.</p>
+          </article>
+          <article class="install-step-card">
+            <span>02</span>
+            <h3>설치</h3>
+            <p>설치 프로그램을 실행하고 안내에 따라 게임 파일을 준비합니다.</p>
+          </article>
+          <article class="install-step-card">
+            <span>03</span>
+            <h3>로그인 후 플레이</h3>
+            <p>계정으로 로그인한 뒤 원하는 게임 모드를 선택해 전장에 합류합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="requirements-section section-band">
+      <div class="section-shell">
+        <div class="section-heading row-heading">
+          <div>
+            <span class="eyebrow">시스템 요구사항</span>
+            <h2>실행 환경</h2>
+          </div>
+          <div class="requirements-tabs" role="tablist" aria-label="운영체제 선택">
+            <button
+              class="requirements-tab is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-requirements-tab="windows"
+            >
+              Windows
+            </button>
+            <button
+              class="requirements-tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-requirements-tab="mac"
+            >
+              Mac
+            </button>
+          </div>
+        </div>
+
+        <div class="requirements-panel is-active" data-requirements-panel="windows">
+          <div class="requirements-table-wrap">
+            <table class="requirements-table">
+              <thead>
+                <tr>
+                  <th scope="col">항목</th>
+                  <th scope="col">최소 사양</th>
+                  <th scope="col">권장 사양</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">운영체제</th>
+                  <td>Windows 10 64-bit</td>
+                  <td>Windows 11 64-bit</td>
+                </tr>
+                <tr>
+                  <th scope="row">CPU</th>
+                  <td>Intel Core i3급</td>
+                  <td>Intel Core i5급 이상</td>
+                </tr>
+                <tr>
+                  <th scope="row">메모리</th>
+                  <td>4GB RAM</td>
+                  <td>8GB RAM</td>
+                </tr>
+                <tr>
+                  <th scope="row">그래픽</th>
+                  <td>DirectX 11 지원 그래픽</td>
+                  <td>전용 그래픽 카드</td>
+                </tr>
+                <tr>
+                  <th scope="row">저장공간</th>
+                  <td>20GB 이상</td>
+                  <td>SSD 20GB 이상</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="requirements-panel" data-requirements-panel="mac">
+          <div class="requirements-table-wrap">
+            <table class="requirements-table">
+              <thead>
+                <tr>
+                  <th scope="col">항목</th>
+                  <th scope="col">최소 사양</th>
+                  <th scope="col">권장 사양</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">운영체제</th>
+                  <td>macOS 12 이상</td>
+                  <td>최신 macOS</td>
+                </tr>
+                <tr>
+                  <th scope="row">CPU</th>
+                  <td>Intel 또는 Apple Silicon</td>
+                  <td>Apple Silicon 권장</td>
+                </tr>
+                <tr>
+                  <th scope="row">메모리</th>
+                  <td>4GB RAM</td>
+                  <td>8GB RAM</td>
+                </tr>
+                <tr>
+                  <th scope="row">그래픽</th>
+                  <td>Metal 지원 그래픽</td>
+                  <td>Metal 2 지원 그래픽</td>
+                </tr>
+                <tr>
+                  <th scope="row">저장공간</th>
+                  <td>20GB 이상</td>
+                  <td>SSD 20GB 이상</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mode-feature-section">
+      <div class="section-shell">
+        <div class="section-heading centered-heading">
+          <span class="eyebrow">전장을 선택하세요</span>
+          <h2>게임 모드</h2>
+        </div>
+        <div class="download-mode-grid">
+          <article class="download-mode-card">
+            <video muted loop playsinline controls poster="../img/download/rift-bg.png">
+              <source src="../img/download/rift-video.mp4" type="video/mp4">
+            </video>
+            <h3>소환사의 협곡</h3>
+            <p>공격로에서 상대를 격파하고 5:5 팀 전투에 뛰어드세요.</p>
+          </article>
+          <article class="download-mode-card">
+            <video muted loop playsinline controls poster="../img/download/aram-bg.png">
+              <source src="../img/download/aram-video.mp4" type="video/mp4">
+            </video>
+            <h3>무작위 총력전</h3>
+            <p>얼어붙은 다리 위에서 펼쳐지는 빠른 전투를 즐기세요.</p>
+          </article>
+          <article class="download-mode-card">
+            <video muted loop playsinline controls poster="../img/download/tft-bg.png">
+              <source src="../img/download/tft-video.mp4" type="video/mp4">
+            </video>
+            <h3>전략적 팀 전투</h3>
+            <p>챔피언을 조합하고 마지막까지 살아남는 전략 전투입니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="download-faq-section">
+      <div class="section-shell">
+        <div class="section-heading centered-heading">
+          <span class="eyebrow">FAQ</span>
+          <h2>자주 묻는 질문</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>이 버튼으로 실제 설치 파일이 다운로드되나요?</summary>
+            <p>아니요. 이 과제용 페이지에서는 외부 설치 파일 URL을 추가하지 않고 기존 회원가입 흐름으로 연결합니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Windows와 Mac 사양을 따로 확인할 수 있나요?</summary>
+            <p>네. 시스템 요구사항 영역에서 Windows/Mac 탭을 눌러 최소 사양과 권장 사양을 비교할 수 있습니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary>설치 후 어떤 게임 모드를 플레이할 수 있나요?</summary>
+            <p>소환사의 협곡, 무작위 총력전, 전략적 팀 전투를 소개 카드에서 확인할 수 있습니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>LEAGUE OF LEGENDS</strong>
+        <span>클라이언트를 설치하고 전장에 합류하세요.</span>
+      </div>
+      <div class="footer-links" aria-label="보조 링크">
+        <a href="../index.html">메인</a>
+        <a href="../pages/champions.html">챔피언</a>
+        <a href="../login/login.html">로그인</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

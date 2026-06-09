@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>리그 오브 레전드</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      defer
+    ></script>
+    <script src="js/champion-list.js" defer></script>
+    <script src="js/news-list.js" defer></script>
+    <script src="js/search.js" defer></script>
+    <script src="js/scroll.js" defer></script>
+    <script src="js/theme.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a
+        class="brand"
+        href="index.html"
+        aria-label="League of Legends home"
+      >
+        <span class="brand-riot">RIOT GAMES</span>
+        <span class="brand-divider"></span>
+        <span class="brand-lol">LOL</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="메뉴 열기"
+        aria-expanded="false"
+        data-nav-toggle
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" aria-label="주요 메뉴" data-primary-nav>
+        <a href="#overview">게임 소개</a>
+        <a href="pages/champions.html">챔피언</a>
+        <a href="pages/news.html">새소식</a>
+        <a href="#style">스킨</a>
+        <a href="#modes">게임 모드</a>
+        <a href="download/index.html">다운로드</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-link" href="login/login.html">로그인</a>
+        <a class="header-cta" href="login/register.html">무료로 플레이하기</a>
+      </div>
+    </header>
+
+    <main class="main-page">
+      <section class="hero-section cinematic-hero" aria-labelledby="hero-title">
+        <video
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="img/home/news-bg.png"
+        >
+          <source src="img/home/intro-video.webm" type="video/webm" />
+        </video>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+          <span class="hero-kicker">소환사의 협곡에 오신 것을 환영합니다</span>
+          <img
+            class="hero-logo"
+            src="img/home/lol-logo.png"
+            alt="League of Legends"
+          />
+          <h1 id="hero-title">
+            전략과 전투가 만나는 5대5 팀 기반 MOBA
+          </h1>
+          <p>
+            챔피언을 선택하고, 팀과 호흡을 맞추고, 상대 넥서스를 파괴해
+            승리를 쟁취하세요.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary lol-btn-primary" href="login/register.html">
+              무료로 플레이하기
+            </a>
+            <a class="button button-secondary lol-btn-secondary" href="#champions">
+              챔피언 보기
+            </a>
+          </div>
+          <div class="hero-meta" aria-label="게임 핵심 정보">
+            <span>5v5 전략 전투</span>
+            <span>다양한 챔피언</span>
+            <span>무료 플레이</span>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#overview" aria-label="게임 소개로 이동"></a>
+      </section>
+
+      <section
+        class="intro-section section-band scroll-reveal"
+        id="overview"
+        aria-labelledby="overview-title"
+      >
+        <div class="section-shell">
+          <div class="section-heading centered-heading">
+            <span class="eyebrow">게임의 핵심</span>
+            <h2 id="overview-title">전장을 지배하세요</h2>
+          </div>
+
+          <div class="feature-grid scroll-reveal-group">
+            <article class="feature-card">
+              <img class="feature-card-image" src="img/download/tft-thumb.png" alt="전략적 팀 전투 이미지" />
+              <span>01</span>
+              <h3>전략</h3>
+              <p>라인 운영, 시야 장악, 오브젝트 선택으로 경기 흐름을 설계합니다.</p>
+            </article>
+            <article class="feature-card">
+              <img class="feature-card-image" src="img/download/aram-thumb.png" alt="전투 장면 이미지" />
+              <span>02</span>
+              <h3>전투</h3>
+              <p>순간 판단과 스킬 연계로 팀 전투의 승패를 결정합니다.</p>
+            </article>
+            <article class="feature-card">
+              <img class="feature-card-image" src="img/champions/akali-bg.png" alt="챔피언 전투 스타일 이미지" />
+              <span>03</span>
+              <h3>챔피언</h3>
+              <p>암살자부터 탱커까지 자신에게 맞는 전투 스타일을 고릅니다.</p>
+            </article>
+            <article class="feature-card">
+              <img class="feature-card-image" src="img/download/rift-thumb.png" alt="팀플레이 전장 이미지" />
+              <span>04</span>
+              <h3>팀플레이</h3>
+              <p>각자의 역할을 살려 한 번의 교전으로 넥서스까지 압박합니다.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="champion-section champion-preview scroll-reveal"
+        id="champions"
+        aria-labelledby="champion-title"
+      >
+        <div class="section-shell champion-layout">
+          <div class="champion-copy">
+            <span class="eyebrow">챔피언을</span>
+            <h2 id="champion-title">선택하세요</h2>
+            <p>
+              적진으로 돌격하거나 후방에서 화력을 쏟아내고, 팀원을 보호하거나
+              전투를 개시하세요. 전장에는 모든 플레이 스타일을 위한 자리가
+              있습니다.
+            </p>
+            <div class="champion-actions">
+              <a class="button button-primary" href="pages/champions.html">
+                더 많은 챔피언 알아보기
+              </a>
+              <a class="button button-secondary" href="login/register.html">
+                지금 플레이하기
+              </a>
+            </div>
+          </div>
+
+          <div class="champion-showcase">
+            <div class="champion-portrait" aria-live="polite">
+              <img
+                class="champion-bg"
+                data-champion-bg
+                src="img/champions/akali-bg.png"
+                alt="아칼리 배경 이미지"
+              />
+              <img
+                class="champion-main"
+                data-champion-image
+                src="img/champions/akali.png"
+                alt="아칼리"
+              />
+              <div class="champion-nameplate">
+                <strong data-champion-name>아칼리</strong>
+                <span data-champion-subtitle>섬기는 이 없는 암살자</span>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="role-tabs champion-card-grid scroll-reveal-group"
+            role="tablist"
+            aria-label="챔피언 역할군"
+          >
+            <button
+              class="role-tab champion-preview-card is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-role-tab
+              data-bs-toggle="modal"
+              data-bs-target="#championAkaliModal"
+              data-name="아칼리"
+              data-subtitle="섬기는 이 없는 암살자"
+              data-image="img/champions/akali.png"
+              data-bg="img/champions/akali-bg.png"
+            >
+              <img
+                class="champion-card-image"
+                src="img/champions/akali.png"
+                alt="아칼리"
+              />
+              <span class="champion-card-role">암살자</span>
+              <strong>아칼리</strong>
+              <small>Akali</small>
+              <span class="champion-card-meta" aria-label="라인 미드 / 탑, 난이도 높음">
+                <span><b>라인</b><em>미드 / 탑</em></span>
+                <span><b>난이도</b><em>높음</em></span>
+              </span>
+            </button>
+            <button
+              class="role-tab champion-preview-card"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-role-tab
+              data-bs-toggle="modal"
+              data-bs-target="#championYasuoModal"
+              data-name="야스오"
+              data-subtitle="용서받지 못한 자"
+              data-image="img/champions/yasuo.png"
+              data-bg="img/champions/yasuo-bg.png"
+            >
+              <img
+                class="champion-card-image"
+                src="img/champions/yasuo.png"
+                alt="야스오"
+              />
+              <span class="champion-card-role">전사</span>
+              <strong>야스오</strong>
+              <small>Yasuo</small>
+              <span class="champion-card-meta" aria-label="라인 미드 / 탑, 난이도 높음">
+                <span><b>라인</b><em>미드 / 탑</em></span>
+                <span><b>난이도</b><em>높음</em></span>
+              </span>
+            </button>
+            <button
+              class="role-tab champion-preview-card"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-role-tab
+              data-bs-toggle="modal"
+              data-bs-target="#championLuxModal"
+              data-name="럭스"
+              data-subtitle="광명의 소녀"
+              data-image="img/champions/lux.png"
+              data-bg="img/champions/lux-bg.png"
+            >
+              <img
+                class="champion-card-image"
+                src="img/champions/lux.png"
+                alt="럭스"
+              />
+              <span class="champion-card-role">마법사</span>
+              <strong>럭스</strong>
+              <small>Lux</small>
+              <span class="champion-card-meta" aria-label="라인 미드 / 서포터, 난이도 보통">
+                <span><b>라인</b><em>미드 / 서포터</em></span>
+                <span><b>난이도</b><em>보통</em></span>
+              </span>
+            </button>
+            <button
+              class="role-tab champion-preview-card"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-role-tab
+              data-bs-toggle="modal"
+              data-bs-target="#championJinxModal"
+              data-name="징크스"
+              data-subtitle="난폭한 말괄량이"
+              data-image="img/champions/jinx.png"
+              data-bg="img/champions/lux-bg.png"
+            >
+              <img
+                class="champion-card-image"
+                src="img/champions/jinx.png"
+                alt="징크스"
+              />
+              <span class="champion-card-role">원거리 딜러</span>
+              <strong>징크스</strong>
+              <small>Jinx</small>
+              <span class="champion-card-meta" aria-label="라인 바텀, 난이도 보통">
+                <span><b>라인</b><em>바텀</em></span>
+                <span><b>난이도</b><em>보통</em></span>
+              </span>
+            </button>
+            <button
+              class="role-tab champion-preview-card"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-role-tab
+              data-bs-toggle="modal"
+              data-bs-target="#championThreshModal"
+              data-name="쓰레쉬"
+              data-subtitle="지옥의 간수"
+              data-image="img/champions/thresh.png"
+              data-bg="img/champions/thresh-bg.png"
+            >
+              <img
+                class="champion-card-image"
+                src="img/champions/thresh.png"
+                alt="쓰레쉬"
+              />
+              <span class="champion-card-role">서포터</span>
+              <strong>쓰레쉬</strong>
+              <small>Thresh</small>
+              <span class="champion-card-meta" aria-label="라인 서포터, 난이도 높음">
+                <span><b>라인</b><em>서포터</em></span>
+                <span><b>난이도</b><em>높음</em></span>
+              </span>
+            </button>
+            <button
+              class="role-tab champion-preview-card"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-role-tab
+              data-bs-toggle="modal"
+              data-bs-target="#championLeonaModal"
+              data-name="레오나"
+              data-subtitle="여명의 빛"
+              data-image="img/champions/leona.png"
+              data-bg="img/champions/leona-bg.png"
+            >
+              <img
+                class="champion-card-image"
+                src="img/champions/leona.png"
+                alt="레오나"
+              />
+              <span class="champion-card-role">탱커</span>
+              <strong>레오나</strong>
+              <small>Leona</small>
+              <span class="champion-card-meta" aria-label="라인 서포터, 난이도 쉬움">
+                <span><b>라인</b><em>서포터</em></span>
+                <span><b>난이도</b><em>쉬움</em></span>
+              </span>
+            </button>
+          </div>
+
+          <div class="champion-catalog-cta">
+            <a class="button button-primary lol-btn-primary" href="pages/champions.html">
+              모든 챔피언 보기
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div
+        class="modal fade champion-bs-modal"
+        id="championAkaliModal"
+        tabindex="-1"
+        aria-labelledby="championAkaliModalTitle"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+          <div class="modal-content">
+            <button
+              class="modal-close champion-modal-close"
+              type="button"
+              data-bs-dismiss="modal"
+              aria-label="닫기"
+            >
+              ×
+            </button>
+            <div class="champion-modal-layout">
+              <div class="champion-modal-splash">
+                <img src="img/champions/akali.png" alt="아칼리" />
+              </div>
+              <div class="champion-modal-copy">
+                <span class="eyebrow">암살자 · 미드 / 탑</span>
+                <h2 id="championAkaliModalTitle">아칼리</h2>
+                <strong>Akali · 섬기는 이 없는 암살자</strong>
+                <p>
+                  기동성과 은신을 활용해 후방을 파고들고 짧은 시간에 핵심
+                  대상을 제압하는 챔피언입니다.
+                </p>
+                <div class="champion-stat-row">
+                  <span>난이도</span>
+                  <b>높음</b>
+                  <i class="difficulty-bars" data-level="3"><span></span><span></span><span></span></i>
+                </div>
+                <ul class="skill-list">
+                  <li><b>표식</b> 진입 후 폭발적인 추가 피해를 노립니다.</li>
+                  <li><b>은신</b> 위험한 순간을 넘기고 재진입 각을 만듭니다.</li>
+                  <li><b>처형</b> 체력이 낮은 적을 빠르게 마무리합니다.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade champion-bs-modal"
+        id="championYasuoModal"
+        tabindex="-1"
+        aria-labelledby="championYasuoModalTitle"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+          <div class="modal-content">
+            <button class="modal-close champion-modal-close" type="button" data-bs-dismiss="modal" aria-label="닫기">×</button>
+            <div class="champion-modal-layout">
+              <div class="champion-modal-splash">
+                <img src="img/champions/yasuo.png" alt="야스오" />
+              </div>
+              <div class="champion-modal-copy">
+                <span class="eyebrow">전사 · 미드 / 탑</span>
+                <h2 id="championYasuoModalTitle">야스오</h2>
+                <strong>Yasuo · 용서받지 못한 자</strong>
+                <p>이동기와 회오리 연계를 통해 전투를 열고 치명적인 검술로 적진을 흔듭니다.</p>
+                <div class="champion-stat-row">
+                  <span>난이도</span>
+                  <b>높음</b>
+                  <i class="difficulty-bars" data-level="3"><span></span><span></span><span></span></i>
+                </div>
+                <ul class="skill-list">
+                  <li><b>검술</b> 빠른 연속 공격으로 압박합니다.</li>
+                  <li><b>바람 장막</b> 투사체 위협을 차단합니다.</li>
+                  <li><b>궁극 연계</b> 띄우기와 함께 교전을 마무리합니다.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade champion-bs-modal"
+        id="championLuxModal"
+        tabindex="-1"
+        aria-labelledby="championLuxModalTitle"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+          <div class="modal-content">
+            <button class="modal-close champion-modal-close" type="button" data-bs-dismiss="modal" aria-label="닫기">×</button>
+            <div class="champion-modal-layout">
+              <div class="champion-modal-splash">
+                <img src="img/champions/lux.png" alt="럭스" />
+              </div>
+              <div class="champion-modal-copy">
+                <span class="eyebrow">마법사 · 미드 / 서포터</span>
+                <h2 id="championLuxModalTitle">럭스</h2>
+                <strong>Lux · 광명의 소녀</strong>
+                <p>긴 사거리의 속박과 보호막, 광역 피해로 전투 전후를 안정적으로 설계합니다.</p>
+                <div class="champion-stat-row">
+                  <span>난이도</span>
+                  <b>보통</b>
+                  <i class="difficulty-bars" data-level="2"><span></span><span></span><span></span></i>
+                </div>
+                <ul class="skill-list">
+                  <li><b>속박</b> 적의 진입과 도주를 제어합니다.</li>
+                  <li><b>보호막</b> 아군의 생존 시간을 늘립니다.</li>
+                  <li><b>광선</b> 먼 거리에서 전투를 마무리합니다.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade champion-bs-modal"
+        id="championJinxModal"
+        tabindex="-1"
+        aria-labelledby="championJinxModalTitle"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+          <div class="modal-content">
+            <button class="modal-close champion-modal-close" type="button" data-bs-dismiss="modal" aria-label="닫기">×</button>
+            <div class="champion-modal-layout">
+              <div class="champion-modal-splash">
+                <img src="img/champions/jinx.png" alt="징크스" />
+              </div>
+              <div class="champion-modal-copy">
+                <span class="eyebrow">원거리 딜러 · 바텀</span>
+                <h2 id="championJinxModalTitle">징크스</h2>
+                <strong>Jinx · 난폭한 말괄량이</strong>
+                <p>긴 사거리와 폭발적인 화력으로 후반 전투에서 팀의 승리 조건이 됩니다.</p>
+                <div class="champion-stat-row">
+                  <span>난이도</span>
+                  <b>보통</b>
+                  <i class="difficulty-bars" data-level="2"><span></span><span></span><span></span></i>
+                </div>
+                <ul class="skill-list">
+                  <li><b>무기 전환</b> 상황에 맞춰 사거리와 속도를 조절합니다.</li>
+                  <li><b>덫</b> 진입하는 적의 발을 묶습니다.</li>
+                  <li><b>로켓</b> 먼 거리의 전투까지 마무리합니다.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade champion-bs-modal"
+        id="championThreshModal"
+        tabindex="-1"
+        aria-labelledby="championThreshModalTitle"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+          <div class="modal-content">
+            <button class="modal-close champion-modal-close" type="button" data-bs-dismiss="modal" aria-label="닫기">×</button>
+            <div class="champion-modal-layout">
+              <div class="champion-modal-splash">
+                <img src="img/champions/thresh.png" alt="쓰레쉬" />
+              </div>
+              <div class="champion-modal-copy">
+                <span class="eyebrow">서포터 · 바텀</span>
+                <h2 id="championThreshModalTitle">쓰레쉬</h2>
+                <strong>Thresh · 지옥의 간수</strong>
+                <p>사슬과 랜턴으로 교전을 시작하거나 아군을 구출하는 플레이메이커입니다.</p>
+                <div class="champion-stat-row">
+                  <span>난이도</span>
+                  <b>높음</b>
+                  <i class="difficulty-bars" data-level="3"><span></span><span></span><span></span></i>
+                </div>
+                <ul class="skill-list">
+                  <li><b>사슬</b> 핵심 대상을 끌어 전투를 엽니다.</li>
+                  <li><b>랜턴</b> 아군에게 재진입 또는 탈출 경로를 제공합니다.</li>
+                  <li><b>감옥</b> 좁은 공간에서 적의 움직임을 제한합니다.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade champion-bs-modal"
+        id="championLeonaModal"
+        tabindex="-1"
+        aria-labelledby="championLeonaModalTitle"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+          <div class="modal-content">
+            <button class="modal-close champion-modal-close" type="button" data-bs-dismiss="modal" aria-label="닫기">×</button>
+            <div class="champion-modal-layout">
+              <div class="champion-modal-splash">
+                <img src="img/champions/leona.png" alt="레오나" />
+              </div>
+              <div class="champion-modal-copy">
+                <span class="eyebrow">탱커 · 서포터</span>
+                <h2 id="championLeonaModalTitle">레오나</h2>
+                <strong>Leona · 여명의 빛</strong>
+                <p>강력한 군중 제어와 단단함으로 앞라인을 만들고 팀 전투를 시작합니다.</p>
+                <div class="champion-stat-row">
+                  <span>난이도</span>
+                  <b>쉬움</b>
+                  <i class="difficulty-bars" data-level="1"><span></span><span></span><span></span></i>
+                </div>
+                <ul class="skill-list">
+                  <li><b>돌진</b> 적에게 빠르게 접근해 전투를 엽니다.</li>
+                  <li><b>방어</b> 피해를 버티며 아군 진입 시간을 벌어줍니다.</li>
+                  <li><b>태양광</b> 넓은 범위의 적을 묶습니다.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section
+        class="news-section section-band scroll-reveal"
+        id="news"
+        aria-labelledby="news-title"
+      >
+        <div class="section-shell">
+          <div class="section-heading row-heading">
+            <div>
+              <span class="eyebrow">최신 업데이트</span>
+              <h2 id="news-title">주목할 만한 소식</h2>
+            </div>
+            <form
+              class="news-search"
+              id="searchForm"
+              role="search"
+              onsubmit="event.preventDefault()"
+            >
+              <label for="searchInput" class="sr-only">챔피언과 뉴스 검색</label>
+              <input
+                type="search"
+                id="searchInput"
+                name="keyword"
+                placeholder="챔피언/뉴스 검색"
+                autocomplete="off"
+                data-filter-input
+                data-filter-target="#newsGrid"
+              />
+              <input
+                class="sr-only"
+                type="search"
+                id="newsSearch"
+                aria-hidden="true"
+                tabindex="-1"
+                autocomplete="off"
+              />
+            </form>
+          </div>
+
+          <section
+            class="search-results-section"
+            id="searchResults"
+            aria-labelledby="searchResultsTitle"
+            aria-live="polite"
+            hidden
+          >
+            <div class="search-results-header">
+              <div>
+                <span class="eyebrow">통합 검색</span>
+                <h3 id="searchResultsTitle">
+                  <span id="searchKeyword">검색어</span> 검색 결과
+                </h3>
+              </div>
+              <button
+                class="button button-secondary"
+                type="button"
+                data-search-close
+              >
+                검색 닫기
+              </button>
+            </div>
+
+            <div class="search-results-layout">
+              <aside
+                class="search-category-tabs"
+                aria-label="검색 결과 분류"
+              >
+                <button
+                  class="search-category-tab is-active"
+                  type="button"
+                  data-search-category="champions"
+                >
+                  챔피언 <span id="champCount">0</span>
+                </button>
+                <button
+                  class="search-category-tab"
+                  type="button"
+                  data-search-category="news"
+                >
+                  뉴스 <span id="newsCount">0</span>
+                </button>
+              </aside>
+
+              <div class="search-result-panels">
+                <div
+                  class="search-result-panel is-active"
+                  data-search-panel="champions"
+                >
+                  <div
+                    class="search-result-list champion-result-list"
+                    id="championResultList"
+                  ></div>
+                  <p class="search-empty" data-empty-state="champions" hidden>
+                    일치하는 챔피언이 없습니다. 이름, 역할, 라인으로 다시
+                    검색해 보세요.
+                  </p>
+                </div>
+                <div class="search-result-panel" data-search-panel="news">
+                  <div
+                    class="search-result-list news-result-list"
+                    id="newsResultList"
+                  ></div>
+                  <p class="search-empty" data-empty-state="news" hidden>
+                    일치하는 뉴스가 없습니다. 다른 키워드로 검색해 보세요.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div class="news-grid scroll-reveal-group" id="newsGrid">
+            <a
+              href="pages/news-view.html?id=patch-26-11-shop"
+              class="news-card"
+              data-search-item
+              data-title="26.11 패치 상점 소식"
+              data-category="공지"
+            >
+              <img src="img/home/news1.jpg" alt="26.11 패치 상점 소식 이미지" />
+              <div class="news-card-body">
+                <span class="news-meta">공지 · 2026-05-29</span>
+                <h3>26.11 패치 상점 소식</h3>
+                <p>새로운 상품과 업데이트된 상점 소식을 확인하세요.</p>
+              </div>
+            </a>
+            <a
+              href="pages/news-view.html?id=pc-room-june-benefit"
+              class="news-card"
+              data-search-item
+              data-title="6월 PC방 혜택"
+              data-category="공지"
+            >
+              <img src="img/home/news2.jpg" alt="6월 PC방 혜택 이미지" />
+              <div class="news-card-body">
+                <span class="news-meta">공지 · 2026-05-29</span>
+                <h3>6월 PC방 혜택</h3>
+                <p>PC방에서 다양한 스킨과 보상을 체험해 보세요.</p>
+              </div>
+            </a>
+            <a
+              href="pages/news-view.html?id=pride-2026"
+              class="news-card"
+              data-search-item
+              data-title="2026년 자부심 기념하기"
+              data-category="커뮤니티"
+            >
+              <img src="img/home/news3.png" alt="2026년 자부심 기념 이벤트 이미지" />
+              <div class="news-card-body">
+                <span class="news-meta">커뮤니티 · 2026-05-28</span>
+                <h3>2026년 자부심 기념하기</h3>
+                <p>함께 자부심과 커뮤니티를 기념해 주세요.</p>
+              </div>
+            </a>
+          </div>
+
+          <div class="champion-catalog-cta news-section-cta">
+            <a class="button button-primary lol-btn-primary" href="pages/news.html">
+              모든 새소식 보기
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="style-section scroll-reveal" id="style" aria-labelledby="style-title">
+        <div class="style-media">
+          <video
+            autoplay
+            muted
+            loop
+            playsinline
+            poster="img/home/skin-bg.png"
+          >
+            <source src="img/home/skin-video.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="style-content">
+          <span class="eyebrow">개성 있는</span>
+          <h2 id="style-title">챔피언</h2>
+          <p>스킨으로 좋아하는 챔피언의 외형을 변경해 보세요.</p>
+          <a class="button button-primary" href="login/register.html">
+            지금 플레이하기
+          </a>
+        </div>
+        <img class="style-champion" src="img/home/skin-champion.png" alt="스킨을 착용한 챔피언 이미지" />
+      </section>
+
+      <section
+        class="mode-section section-band scroll-reveal"
+        id="modes"
+        aria-labelledby="mode-title"
+      >
+        <div class="section-shell mode-layout">
+          <div class="section-heading centered-heading">
+            <span class="eyebrow">다양하게</span>
+            <h2 id="mode-title">플레이</h2>
+          </div>
+
+          <div class="mode-panel">
+            <div class="mode-visual">
+              <img
+                data-mode-bg
+                src="img/download/rift-bg.png"
+                alt="소환사의 협곡 게임 모드 배경"
+              />
+            </div>
+            <div class="mode-content">
+              <span class="mode-kicker">최고의 인기 게임 모드</span>
+              <h3 data-mode-title>소환사의 협곡</h3>
+              <p data-mode-copy>
+                공격로에서 상대를 격파하고 5:5 팀 전투에 뛰어들어 적 넥서스를
+                파괴해 보세요.
+              </p>
+              <a class="button button-primary" href="download/index.html">
+                다운로드 페이지로 이동
+              </a>
+            </div>
+          </div>
+
+          <div class="mode-tabs scroll-reveal-group" role="tablist" aria-label="게임 모드">
+            <button
+              class="mode-tab is-active"
+              type="button"
+              aria-selected="true"
+              data-mode-tab
+              data-title="소환사의 협곡"
+              data-copy="공격로에서 상대를 격파하고 5:5 팀 전투에 뛰어들어 적 넥서스를 파괴해 보세요."
+              data-bg="img/download/rift-bg.png"
+            >
+              <img src="img/download/rift-thumb.png" alt="소환사의 협곡 썸네일" />
+              <span>소환사의 협곡</span>
+            </button>
+            <button
+              class="mode-tab"
+              type="button"
+              aria-selected="false"
+              data-mode-tab
+              data-title="무작위 총력전"
+              data-copy="얼어붙은 다리 위에서 펼쳐지는 박진감 넘치는 5:5 게임 모드입니다."
+              data-bg="img/download/aram-bg.png"
+            >
+              <img src="img/download/aram-thumb.png" alt="무작위 총력전 썸네일" />
+              <span>무작위 총력전</span>
+            </button>
+            <button
+              class="mode-tab"
+              type="button"
+              aria-selected="false"
+              data-mode-tab
+              data-title="전략적 팀 전투"
+              data-copy="챔피언들로 전략적인 팀을 구성해 결투장으로 진격시키세요."
+              data-bg="img/download/tft-bg.png"
+            >
+              <img src="img/download/tft-thumb.png" alt="전략적 팀 전투 썸네일" />
+              <span>전략적 팀 전투</span>
+            </button>
+          </div>
+
+          <aside class="download-callout" aria-label="다운로드 안내">
+            <div>
+              <span class="eyebrow">지금 시작하기</span>
+              <h3>클라이언트를 설치하고 전장에 합류하세요.</h3>
+            </div>
+            <a class="button button-secondary" href="download/index.html">
+              다운로드 보기
+            </a>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <strong>LEAGUE OF LEGENDS</strong>
+          <span>무료로 플레이하고 전장에 합류하세요.</span>
+        </div>
+        <div class="footer-links" aria-label="보조 링크">
+          <a href="#overview">게임 소개</a>
+          <a href="pages/champions.html">챔피언</a>
+          <a href="download/index.html">다운로드</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

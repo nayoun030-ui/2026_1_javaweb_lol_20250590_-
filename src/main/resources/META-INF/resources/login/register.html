@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>회원가입 | 리그 오브 레전드</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/search.js" defer></script>
+  <script src="../js/password_hash.js" defer></script>
+  <script src="../js/register_check.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="League of Legends home">
+      <span class="brand-riot">RIOT GAMES</span>
+      <span class="brand-divider"></span>
+      <span class="brand-lol">LOL</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" data-nav-toggle>
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="primary-nav" aria-label="주요 메뉴" data-primary-nav>
+      <a href="../pages/news.html">새소식</a>
+      <a href="../pages/champions.html">챔피언</a>
+      <a href="../download/index.html">다운로드</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-link" href="login.html">로그인</a>
+      <a class="header-cta" href="../index.html">메인으로</a>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <section class="auth-hero auth-hero-register lol-auth-screen" aria-labelledby="register-title">
+      <video autoplay muted loop playsinline>
+        <source src="../img/home/intro-video.webm" type="video/webm">
+      </video>
+      <div class="auth-card auth-panel auth-card-wide">
+        <div class="auth-card-header">
+          <span class="eyebrow">무료로 플레이하기</span>
+          <h1 id="register-title">회원가입</h1>
+          <p>계정을 만들고 챔피언을 선택해 전장에 합류하세요.</p>
+        </div>
+
+        <form
+          class="auth-form"
+          id="registerForm"
+          action="/register_check"
+          method="post"
+          onsubmit="return validateAndShowModal(event)"
+        >
+          <div class="form-grid">
+            <label class="form-field">
+              <span>아이디</span>
+              <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="4자 이상"
+                autocomplete="username"
+                required
+              >
+              <small class="field-message" id="usernameError" data-error-for="username"></small>
+            </label>
+            <label class="form-field">
+              <span>소환사명</span>
+              <input
+                type="text"
+                id="summonerName"
+                name="summonerName"
+                placeholder="소환사명"
+                required
+              >
+              <small class="field-message" aria-hidden="true"></small>
+            </label>
+          </div>
+
+          <label class="form-field">
+            <span>이메일</span>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="이메일 주소"
+              autocomplete="email"
+              required
+            >
+            <small class="field-message" id="emailError" data-error-for="email"></small>
+          </label>
+
+          <div class="form-grid">
+            <label class="form-field">
+              <span>비밀번호</span>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="비밀번호"
+                autocomplete="new-password"
+                required
+              >
+            </label>
+            <label class="form-field">
+              <span>비밀번호 확인</span>
+              <input
+                type="password"
+                id="passwordConfirm"
+                name="passwordConfirm"
+                placeholder="비밀번호 확인"
+                autocomplete="new-password"
+                required
+              >
+            </label>
+          </div>
+
+          <input type="hidden" id="hashedPassword" name="hashedPassword">
+          <p class="form-message" id="registerMessage" role="status" aria-live="polite"></p>
+          <button class="button button-primary" type="submit">계정 만들기</button>
+        </form>
+
+        <div class="auth-links">
+          <a href="login.html">이미 계정이 있나요?</a>
+          <a href="../index.html">메인으로 돌아가기</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>LEAGUE OF LEGENDS</strong>
+        <span>계정을 만들고 챔피언, 새소식, 다운로드 정보를 한 곳에서 확인하세요.</span>
+      </div>
+      <nav class="footer-links" aria-label="하단 메뉴">
+        <a href="../index.html">메인</a>
+        <a href="../pages/champions.html">챔피언</a>
+        <a href="../pages/news.html">새소식</a>
+        <a href="../download/index.html">다운로드</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="lol-toast" id="authToast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

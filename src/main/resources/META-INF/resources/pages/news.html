@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>새소식 | League of Legends</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html" aria-label="League of Legends home">
+        <span class="brand-riot">RIOT GAMES</span>
+        <span class="brand-divider"></span>
+        <span class="brand-lol">LOL</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="메뉴 열기"
+        aria-expanded="false"
+        data-nav-toggle
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" aria-label="주요 메뉴" data-primary-nav>
+        <a href="../index.html#overview">게임 소개</a>
+        <a href="champions.html">챔피언</a>
+        <a class="is-active" href="news.html" aria-current="page">새소식</a>
+        <a href="../download/index.html">다운로드</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-link" href="../login/login.html">로그인</a>
+        <a class="header-cta" href="../login/register.html">무료로 플레이하기</a>
+      </div>
+    </header>
+
+    <main class="news-page-main">
+      <section class="news-page-hero" aria-labelledby="newsPageTitle">
+        <div class="news-page-hero-copy">
+          <span class="eyebrow">NEWS CENTER</span>
+          <h1 id="newsPageTitle">새소식</h1>
+          <p>패치 노트, 이벤트, 업데이트 소식을 확인하세요.</p>
+        </div>
+      </section>
+
+      <section class="news-page-section" aria-labelledby="newsFeaturedTitle">
+        <div class="section-shell">
+          <div class="section-heading row-heading">
+            <div>
+              <span class="eyebrow">FEATURED</span>
+              <h2 id="newsFeaturedTitle">주요 뉴스</h2>
+            </div>
+          </div>
+
+          <div class="news-page-featured" id="newsFeatured" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="news-page-section news-page-list-section" aria-labelledby="newsListTitle">
+        <div class="section-shell">
+          <div class="news-page-toolbar">
+            <div>
+              <span class="eyebrow">BROWSE</span>
+              <h2 id="newsListTitle">소식 모아보기</h2>
+              <p>카테고리와 검색어를 함께 사용해 원하는 업데이트를 빠르게 찾아보세요.</p>
+            </div>
+
+            <div class="news-page-search">
+              <label class="sr-only" for="newsSearchInput">뉴스 검색</label>
+              <input
+                id="newsSearchInput"
+                type="search"
+                placeholder="제목, 태그, 카테고리 검색"
+                autocomplete="off"
+              />
+              <button
+                class="news-page-search-clear"
+                id="newsSearchClear"
+                type="button"
+                aria-label="뉴스 검색어 지우기"
+                hidden
+              >
+                ×
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="news-page-filter-group"
+            id="newsFilterGroup"
+            aria-label="뉴스 카테고리 필터"
+          >
+            <button class="news-page-filter is-active" type="button" data-news-filter="all" aria-pressed="true">
+              전체
+            </button>
+            <button class="news-page-filter" type="button" data-news-filter="게임 업데이트" aria-pressed="false">
+              게임 업데이트
+            </button>
+            <button class="news-page-filter" type="button" data-news-filter="패치 노트" aria-pressed="false">
+              패치 노트
+            </button>
+            <button class="news-page-filter" type="button" data-news-filter="이벤트" aria-pressed="false">
+              이벤트
+            </button>
+            <button class="news-page-filter" type="button" data-news-filter="e스포츠" aria-pressed="false">
+              e스포츠
+            </button>
+            <button class="news-page-filter" type="button" data-news-filter="개발자 노트" aria-pressed="false">
+              개발자 노트
+            </button>
+          </div>
+
+          <p class="news-page-count" id="newsResultCount" aria-live="polite">
+            소식을 불러오는 중입니다.
+          </p>
+
+          <div class="state-message state-message-warning" id="newsLoadStatus" role="status" aria-live="polite" hidden>
+            <div>
+              <strong>뉴스 데이터를 불러오지 못했습니다.</strong>
+              <p>데이터 파일이 비어 있거나 로드되지 않았습니다. 잠시 후 다시 시도해 주세요.</p>
+            </div>
+            <button class="button button-secondary" type="button" id="newsRetryButton">다시 시도</button>
+          </div>
+
+          <div class="news-page-grid" id="newsGrid" aria-live="polite"></div>
+
+          <div class="news-page-empty" id="newsNoResult" hidden>
+            <strong>검색 결과가 없습니다.</strong>
+            <p>다른 키워드를 입력하거나 카테고리를 전체로 바꿔 다시 확인해보세요.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <strong>LEAGUE OF LEGENDS</strong>
+          <span>패치 노트, 이벤트, 업데이트 소식을 한 곳에서 확인하세요.</span>
+        </div>
+        <nav class="footer-links" aria-label="하단 메뉴">
+          <a href="../index.html">메인</a>
+          <a href="champions.html">챔피언</a>
+          <a href="news.html">새소식</a>
+          <a href="../download/index.html">다운로드</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/news-list.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="../js/news.js"></script>
+  </body>
+</html>
